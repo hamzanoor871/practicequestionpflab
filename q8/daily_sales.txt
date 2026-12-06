@@ -1,0 +1,5 @@
+101 Burger 900
+102 Pizza 1200
+103 Sandwich 900
+2009 burger 600
+2005 pizza 140000

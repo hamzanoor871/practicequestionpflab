@@ -1,0 +1,6 @@
+A : 4
+B : 3
+C : 2
+valid 9
+invalid votes: 4
+WINNER IS A
